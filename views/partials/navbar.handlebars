@@ -1,0 +1,20 @@
+{{! navbar }}
+
+<nav class="navbar">
+    <div class="navbar-logo">
+        <img src="/assets/img/logo.png" alt="AgnoRated Logo" class="logo-img">
+        <span>AgnoRated</span>
+    </div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/establishments">Browse</a>
+
+        {{#if session.userId}}
+            <a href="/profile">Profile</a>
+            <a href="/logout">Logout ({{session.username}})</a>
+        {{else}}
+            <a href="/login">Login</a>
+            <a href="/register">Register</a>
+        {{/if}}
+    </div>
+</nav>
